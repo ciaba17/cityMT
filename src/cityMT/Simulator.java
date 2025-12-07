@@ -16,6 +16,9 @@ public class Simulator {
         pool = Executors.newFixedThreadPool(nThread);
 
         city = new City("First City");
+
+        System.out.println("cai");
+
     }
 
     public void stop() {

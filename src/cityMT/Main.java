@@ -1,7 +1,7 @@
 package cityMT;
 
 public class Main {
-    public void main(String args[]) {
+    public static void main(String args[]) {
         Simulator simulator = new Simulator();
 
         simulator.start();

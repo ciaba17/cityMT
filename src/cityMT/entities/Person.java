@@ -3,7 +3,7 @@ package cityMT.entities;
 public class Person implements Runnable{
     private final String name;
 
-    Person(String name) {
+    public Person(String name) {
         this.name = name;
     }
 
@@ -13,8 +13,6 @@ public class Person implements Runnable{
     }
 
     private void walk() {
-
+        System.out.println(this.name + " walking");
     }
-
-
 }
